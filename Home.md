@@ -2,7 +2,7 @@ Welcome to the DeepMimic wiki!
 
 - To train DeepMimic
 
-	``python eDeepMimic.py --arg_file file.txt``
+	``python DeepMimic.py --arg_file file.txt``
 
 - Use the ``--vis`` flag to visualize the agent during execution.
 
